@@ -1,6 +1,6 @@
 ---
 title: Animatronic eyes
-order: 11
+order: 12
 published: false
 summary: Servo-driven eyes and eyelids on a Raspberry Pi, with face tracking.
 highlight: WIP
