@@ -1,0 +1,23 @@
+navbar_entries:
+  - title: projects
+    url: /#projects
+  - title: work
+    url: /work/
+  - title: tools
+    url: /tools/
+  - title: writing
+    url: /writing/
+  - title: teaching
+    url: /teaching/
+  - title: about
+    url: /about/
+
+footer_entries:
+  - title: github
+    url: https://github.com/morganloomis
+  - title: linkedin
+    url: https://www.linkedin.com/in/morganloomis
+  - title: email
+    url: mailto:morganloomis@gmail.com
+  - title: feed
+    url: /feed.xml

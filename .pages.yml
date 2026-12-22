@@ -1,0 +1,42 @@
+# Pages CMS (https://pagescms.org): edit posts and project pages in the browser.
+# Sign in at app.pagescms.org with GitHub and open this repository.
+media:
+  input: images
+  output: /images
+content:
+  - name: posts
+    label: Writing
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: published, label: Published, type: boolean, default: true }
+      - { name: body, label: Body, type: rich-text }
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    view:
+      fields: [title, order]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: order, label: Order on the home page, type: number }
+      - { name: summary, label: Card text, type: string }
+      - { name: highlight, label: Badge (e.g. WIP), type: string }
+      - { name: youtube, label: YouTube video ID, type: string }
+      - { name: vimeo, label: Vimeo video ID, type: string }
+      - { name: video, label: Video file, type: file }
+      - { name: published, label: Show on the site, type: boolean, default: true }
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Label, type: string }
+          - { name: url, label: Address, type: string }
+      - { name: body, label: Page text, type: rich-text }
