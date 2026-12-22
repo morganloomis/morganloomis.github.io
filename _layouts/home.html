@@ -1,0 +1,56 @@
+---
+layout: default
+---
+
+<header>
+{% if site.theme_config.show_navbar == true %}
+  {% include horizontal_list.html collection=site.data.home.navbar_entries %}
+  <div class="dashed"></div>
+{% endif %}
+
+  <h1>{{ site.title }}</h1>
+  {% if site.theme_config.show_description == true %}
+    <p>{{ site.description }}</p>
+  {% endif %}
+</header>
+
+{{ content }}
+
+{% if site.theme_config.show_projects == true %}
+  <h2 class="section-label" id="projects">{{ site.theme_config.home.title_projects }}</h2>
+  {% assign projects = site.projects | where_exp: "p", "p.hidden != true" | sort: "order" %}
+  <ul class="horizontal-list">
+  {% for item in projects %}
+    <li class="card">
+      <a href="{{ item.url | relative_url }}">
+        <span class="header">
+          {{ item.title }}
+          {% if item.highlight %}<mark>{{ item.highlight }}</mark>{% endif %}
+        </span>
+        <hr />
+        <p class="body">{{ item.summary }}</p>
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
+{% endif %}
+
+{% if site.theme_config.show_blog == true and site.posts.size > 0 %}
+  <h2 class="section-label">{{ site.theme_config.home.title_blog }}</h2>
+  <ul>
+    {% for post in site.posts limit:5 %}
+      <li class="post-list-item">
+        <span class="home-date">{{ post.date | date: site.theme_config.date_format }}»</span>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+  <p><a href="{{ "/writing/" | relative_url }}">All writing →</a></p>
+{% endif %}
+
+{% if site.theme_config.show_footer == true %}
+  <footer>
+    <div class="dashed"></div>
+    {% include horizontal_list.html collection=site.data.home.footer_entries %}
+  </footer>
+{% endif %}

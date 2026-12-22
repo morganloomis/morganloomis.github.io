@@ -4,14 +4,8 @@ title: About
 permalink: /about/
 ---
 
-Hello, welcome to my website. I’ve been working as an animator and rigger in the visual effects industry since 2005. I live with my family in New Zealand.
+Hello. I'm Morgan, an animator, rigger and tool developer. I've worked in visual effects and animation since 2005, and I live with my family in Northland, New Zealand.
 
-### About Me
+I'm always looking for ways to improve how artists work, and I enjoy scripting almost as much as animating. I've learned a lot from people generously sharing their knowledge and tools, and this site is one way I give a little back. These days that includes AI tools that help artists rather than replace them, small hardware projects, and teaching.
 
-I’m always looking for ways to improve animation workflow and pipeline, and I enjoy scripting almost as much as animating. I’ve learned a lot over the years from people selflessly sharing their knowledge and tools, and hopefully this site will be a way to give a little bit back to our awesome community.
-
-Feel free to drop me a line if you have any questions or comments.
-
-### Contact Me
-
-[morganloomis@gmail.com](mailto:morganloomis@gmail.com)
+Feel free to get in touch with questions or ideas: [morganloomis@gmail.com](mailto:morganloomis@gmail.com)

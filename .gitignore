@@ -12,3 +12,12 @@ package.json
 .sublime-workspace
 .py
 .pyc
+
+# >>> stand-up
+timesheet.csv
+machinetime.csv
+.timesheet.lock
+openspec/changes/**/media/
+# <<< stand-up
+
+.claude/settings.local.json

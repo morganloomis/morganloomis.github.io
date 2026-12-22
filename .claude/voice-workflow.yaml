@@ -1,0 +1,25 @@
+# stand-up installed: c37ba4952ac51cb4f46d873e0c91576f24594d0d
+# This project's settings for the stand-up voice ticket kit. Flat `key: value` lines, comments on
+# their own lines. The first line is written by install.py; the rest is the project's, never
+# overwritten. Key reference: ~/.claude/skills/vt-kit/WORKFLOW.md, "Project stub".
+# The skills take tests, maintainer_check, archive_checks, archive_rules, plan_checks, apply_rules
+# and indexes from here, and any missing here from .claude/tracker-workflow.yaml when there is one.
+
+# The project's name as it goes in the timesheet.
+project: website
+
+# Its tracker issue-key prefix, when it also uses the tracker kit.
+issue_key_prefix:
+
+# The folder with the git repo and openspec, when it is not this one.
+repo: .
+
+# Send a message when a ticket reaches testing (questions are always sent).
+notify_finished: true
+
+# Where timesheet.csv and machinetime.csv go, relative to the project. Point several projects at
+# one shared folder to keep one timesheet.
+timesheet_dir: .
+
+# A session open longer than this is taken for a forgotten clock-out, and Claude asks.
+forgotten_clock_out_hours: 3

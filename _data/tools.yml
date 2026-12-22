@@ -1,0 +1,193 @@
+# One entry per ml_tools script. doc: true when tool/<name>.md exists. new: added since the 2019 site.
+- name: ml_animCurveEditor
+  icon: true
+  desc: Various tools for editing animation curves, similar to video clip non-linear editing tools.
+  doc: true
+- name: ml_arcTracer
+  icon: true
+  desc: Create a line on screen which traces the path of an animated object.
+  doc: true
+- name: ml_ballisticAnimation
+  icon: false
+  desc: Runs very simple gravity physics on the translation of an object, taking into account initial velocity.
+  doc: true
+- name: ml_breakdown
+  icon: true
+  desc: Blend a keyframe or pose with the next or previous keys, essentially creating a breakdown pose that is weighted one way or the other.
+  doc: true
+- name: ml_cameraDepthDragger
+  icon: true
+  desc: Move objects closer to or further from camera, such that they don't change location in screen space, just get larger or smaller in frame.
+  doc: true
+- name: ml_centerOfMass
+  icon: false
+  desc: Create a locator that approximates the Center of Mass for the character.
+  doc: true
+- name: ml_cleanScene
+  icon: false
+  desc: 'Clean up a scene: orphaned animation curves, unused shaders, empty layers and sets, and modelling leftovers.'
+  doc: false
+  new: true
+- name: ml_colorControl
+  icon: false
+  desc: Color selections of nodes as a gradient.
+  doc: true
+- name: ml_constrain
+  icon: false
+  desc: Constrain a transform to a mesh vertex.
+  doc: false
+  new: true
+- name: ml_controlLibrary
+  icon: false
+  desc: Export and import nurbs curves to be used as animation controls.
+  doc: true
+- name: ml_convertRotationOrder
+  icon: true
+  desc: Change the rotation order of an object while preserving animation.
+  doc: true
+- name: ml_copyAnim
+  icon: true
+  desc: Copy animation curves either completely or in part from one node or hierarchy to another.
+  doc: true
+- name: ml_copySkin
+  icon: false
+  desc: Copy a skinCluster from one mesh to another, or to a selection of vertices.
+  doc: true
+- name: ml_curveSwap
+  icon: false
+  desc: Swap animation curves, on the current frame or across the range.
+  doc: false
+  new: true
+- name: ml_deleteKey
+  icon: true
+  desc: A more robust tool for deleting keyframes in Maya, including deleting keys on the current frame and which are visible in the graph editor.
+  doc: true
+- name: ml_frameGraphEditor
+  icon: false
+  desc: Frame the graph editor nicely based on the time slider range or the selected keys.
+  doc: true
+- name: ml_goToKeyframe
+  icon: true
+  desc: A more robust tool for navigating to the next or previous keyframe.
+  doc: true
+- name: ml_graphEditorMask
+  icon: false
+  desc: Quickly mask the visible curves in the graph editor.
+  doc: true
+- name: ml_hold
+  icon: true
+  desc: Quickly create animation holds, either for individual poses or over a range of keys.
+  doc: true
+- name: ml_keyValueDragger
+  icon: true
+  desc: Scale keyframes to their default value by dragging in the viewport.
+  doc: true
+- name: ml_lockAndHideAttributes
+  icon: false
+  desc: Quickly set the locked and keyable state of attributes in the channel box.
+  doc: true
+- name: ml_match
+  icon: false
+  desc: Match or retarget one puppet to another puppet, or to a skeleton.
+  doc: false
+  new: true
+- name: ml_parentShape
+  icon: false
+  desc: Reparent shape nodes to a different transform, or unparent shape nodes to a new transform.
+  doc: true
+- name: ml_pasteImagePlane
+  icon: false
+  desc: Paste an image from the clipboard straight into the scene as an image plane.
+  doc: false
+  new: true
+- name: ml_pivot
+  icon: false
+  desc: Change the rotate pivot of animated nodes.
+  doc: true
+- name: ml_puppet
+  icon: false
+  desc: Support tools for puppets.
+  doc: true
+- name: ml_resetBind
+  icon: false
+  desc: Quickly remove and recreate a skinCluster while maintaining history.
+  doc: true
+- name: ml_resetChannels
+  icon: true
+  desc: Set the selected channels in the channel box to their default values.
+  doc: true
+- name: ml_retarget
+  icon: false
+  desc: Import motion capture, tag skeletons and bake retargeted animation.
+  doc: false
+  new: true
+- name: ml_salientPoints
+  icon: false
+  desc: Find the key poses in dense animation curves, such as motion capture.
+  doc: false
+  new: true
+- name: ml_selectKeyed
+  icon: true
+  desc: Select all keyed nodes within a puppet.
+  doc: true
+- name: ml_setKey
+  icon: true
+  desc: A more robust tool for setting keyframes in Maya, including setting keys on selected channels, keyed channels, and several other options.
+  doc: true
+- name: ml_skinConstraint
+  icon: false
+  desc: Constrain a transform to a skinned vertex, following its skin weights.
+  doc: false
+  new: true
+- name: ml_snap
+  icon: false
+  desc: Snap one transform to another in world space.
+  doc: false
+  new: true
+- name: ml_snapBake
+  icon: false
+  desc: Pin objects in world space with snap locators, then bake them.
+  doc: false
+  new: true
+- name: ml_softWeights
+  icon: false
+  desc: Set cluster or skinCluster weights based on the current vertex soft selection.
+  doc: true
+- name: ml_spacing
+  icon: false
+  desc: 'Re-space keys with easing curves: linear, sine, quad and cubic.'
+  doc: false
+  new: true
+- name: ml_stopwatch
+  icon: true
+  desc: Record the timing of mouse clicks to help you plan out the timing of your shot.
+  doc: true
+- name: ml_tangentType
+  icon: false
+  desc: Set key tangent types from a small window.
+  doc: false
+  new: true
+- name: ml_tangentWeight
+  icon: true
+  desc: Scale keyframe tangents up or down incrementally without changing their angle.
+  doc: true
+- name: ml_toggleVisibility
+  icon: true
+  desc: Toggle the visibility of an object off and on, regardless of the attribute's locked or keyable state.
+  doc: true
+- name: ml_toolbox
+  icon: false
+  desc: Create custom menus in Maya's main menu bar for organizing scripts, just by putting them into directories.
+  doc: true
+- name: ml_transferKeytimes
+  icon: true
+  desc: Copy keytimes from one node to another.
+  doc: true
+- name: ml_utilities
+  icon: false
+  desc: A collection of support functions that are required by several of the tools in this library.
+  doc: true
+- name: ml_worldBake
+  icon: true
+  desc: Temporarily bake animation to locators in world (or custom) space.
+  doc: true
