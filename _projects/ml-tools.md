@@ -1,8 +1,7 @@
 ---
 title: ml_tools
 order: 9
-published: false
-summary: Free Maya animation and rigging tools, used in studios around the world.
+summary: Free Maya animation and rigging tools I have shared for years, open source on GitHub.
 links:
   - title: All the tools
     url: /tools/
