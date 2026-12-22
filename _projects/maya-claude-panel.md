@@ -1,6 +1,6 @@
 ---
 title: Maya script panel
-order: 10
+order: 11
 published: false
 summary: A Maya panel that turns plain-English requests into Python scripts with Claude.
 highlight: WIP
