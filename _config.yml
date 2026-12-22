@@ -21,8 +21,8 @@ defaults:
     values: { layout: post }
 
 theme_config:
-  appearance: "auto"            # "light", "dark" or "auto"
-  appearance_toggle: true
+  appearance: "dark"            # orange and black, like the old site
+  appearance_toggle: false
   date_format: "%Y-%m-%d"
   show_description: true
   show_navbar: true
